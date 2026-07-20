@@ -1,0 +1,277 @@
+{
+  "Blueprint - Sistema de Agentes Analisis Social (v1).md": {
+    "mtime": 1784301966.8976858,
+    "ast_hash": "694da22c9a0f22a8164096f1b74fc315",
+    "semantic_hash": ""
+  },
+  "Diccionario de Datos Social (v1).md": {
+    "mtime": 1784301964.9282515,
+    "ast_hash": "d4fbb0fa170b41d2b60f986d0f4abf18",
+    "semantic_hash": ""
+  },
+  "graphify-out/converted/Modelo de Datos Social v1_00448f63.md": {
+    "mtime": 1784212244.7969627,
+    "ast_hash": "be7621bb4dd0df9f1353fec531183f07",
+    "semantic_hash": ""
+  },
+  "00-Indice/\u00cdndice del Vault (MOC).md": {
+    "mtime": 1784301954.786677,
+    "ast_hash": "6f73e27d7e3fb67446684c9292467cc1",
+    "semantic_hash": ""
+  },
+  "01-Negocio/Audiencia - ICP.md": {
+    "mtime": 1784301954.787902,
+    "ast_hash": "f88b016aa1cd63f91375f95264e751b2",
+    "semantic_hash": ""
+  },
+  "01-Negocio/Marca - Cliente.md": {
+    "mtime": 1784301954.7874048,
+    "ast_hash": "814403e1fca7e602a9dba4cf57488789",
+    "semantic_hash": ""
+  },
+  "02-Cuentas/Cuentas y Perfiles.md": {
+    "mtime": 1784301954.7890196,
+    "ast_hash": "8f03f30d48ac6843e652a5072b83f983",
+    "semantic_hash": ""
+  },
+  "03-Datos/Base de Datos Performance Social.md": {
+    "mtime": 1784301954.7900052,
+    "ast_hash": "059bf59572f6f3cb70206e3507779973",
+    "semantic_hash": ""
+  },
+  "04-Metricas/Alcance.md": {
+    "mtime": 1784301954.793178,
+    "ast_hash": "e1d6c04c4e308998e59f5d56ab04734f",
+    "semantic_hash": ""
+  },
+  "04-Metricas/CPC.md": {
+    "mtime": 1784301954.795695,
+    "ast_hash": "52f0a03407cb52b0524d4e30db4f8f25",
+    "semantic_hash": ""
+  },
+  "04-Metricas/CPM.md": {
+    "mtime": 1784301954.7951314,
+    "ast_hash": "52331d94653a23a9cbd5e470820d1b53",
+    "semantic_hash": ""
+  },
+  "04-Metricas/CTR.md": {
+    "mtime": 1784301954.796258,
+    "ast_hash": "e41d637ca5b6273ff2325b732020f3d9",
+    "semantic_hash": ""
+  },
+  "04-Metricas/Engagement Rate.md": {
+    "mtime": 1784301954.7927244,
+    "ast_hash": "49df333158695eb033bacd110b47c9b1",
+    "semantic_hash": ""
+  },
+  "04-Metricas/Frecuencia.md": {
+    "mtime": 1784301954.7937925,
+    "ast_hash": "09fb9962e145c968509e1a2257bf1aae",
+    "semantic_hash": ""
+  },
+  "04-Metricas/Impresiones.md": {
+    "mtime": 1784301954.7914503,
+    "ast_hash": "a4fd10c290f90801ef4e7c542f8f46b1",
+    "semantic_hash": ""
+  },
+  "04-Metricas/Interacciones.md": {
+    "mtime": 1784301954.792219,
+    "ast_hash": "604126b6c5db0ce7e8544764567aed31",
+    "semantic_hash": ""
+  },
+  "04-Metricas/M\u00e9tricas - \u00cdndice.md": {
+    "mtime": 1784301954.790628,
+    "ast_hash": "c62bc9fb322f69f69365a717c208acef",
+    "semantic_hash": ""
+  },
+  "05-Campanas/Campa\u00f1a Verano 2026.md": {
+    "mtime": 1784301954.7989507,
+    "ast_hash": "786f0bab4411cdac3ed41a25e4a61d8f",
+    "semantic_hash": ""
+  },
+  "05-Campanas/Campa\u00f1as - \u00cdndice.md": {
+    "mtime": 1784301954.79751,
+    "ast_hash": "e3a8b34e6ce9bdb47032fb2b7d5ae5d3",
+    "semantic_hash": ""
+  },
+  "06-Publicaciones/Publicaciones Destacadas.md": {
+    "mtime": 1784301954.7998693,
+    "ast_hash": "4a9818a4d1caf5b574b5c3ee484b92a7",
+    "semantic_hash": ""
+  },
+  "07-Periodos/2026-07.md": {
+    "mtime": 1784301954.8018854,
+    "ast_hash": "cd229159e87ce30981256e9c650bae58",
+    "semantic_hash": ""
+  },
+  "07-Periodos/Periodos - \u00cdndice.md": {
+    "mtime": 1784301954.801331,
+    "ast_hash": "43932e75d436d984217dbbdfae6ce0f2",
+    "semantic_hash": ""
+  },
+  "08-Insights/Insight - Ca\u00edda de CTR 2da quincena julio 2026.md": {
+    "mtime": 1784301954.8039649,
+    "ast_hash": "313de695457123e0f224a4d368d1f977",
+    "semantic_hash": ""
+  },
+  "08-Insights/Insights - \u00cdndice.md": {
+    "mtime": 1784301954.803361,
+    "ast_hash": "9b96be34b0cc3e5926e5a8da337fa7bf",
+    "semantic_hash": ""
+  },
+  "09-Aprendizajes/Aprendizajes e Hip\u00f3tesis.md": {
+    "mtime": 1784301954.8048182,
+    "ast_hash": "2be04a27de2b58908702a814e6e85ebe",
+    "semantic_hash": ""
+  },
+  "10-Contexto/Contexto Externo.md": {
+    "mtime": 1784301954.805735,
+    "ast_hash": "e66a9c36400de72232da0d0bc4dfa65e",
+    "semantic_hash": ""
+  },
+  "11-Glosario/Glosario y Convenciones.md": {
+    "mtime": 1784301954.8070548,
+    "ast_hash": "ec79c5d7194122bc1ff1c90d86d4da9a",
+    "semantic_hash": ""
+  },
+  "07-Periodos/2024-03.md": {
+    "mtime": 1784310719.1054912,
+    "ast_hash": "fd85dbcb359d850cf207cd157d776768",
+    "semantic_hash": ""
+  },
+  "07-Periodos/2024-04.md": {
+    "mtime": 1784310729.6039846,
+    "ast_hash": "def51aa86e8b6a43b33b25b83770d208",
+    "semantic_hash": ""
+  },
+  "07-Periodos/2024-05.md": {
+    "mtime": 1784310740.1685817,
+    "ast_hash": "e16e2fe38ebf37579d2b76e38b19365e",
+    "semantic_hash": ""
+  },
+  "07-Periodos/2024-06.md": {
+    "mtime": 1784310749.6744375,
+    "ast_hash": "5fcee805794aeebae3eb2d8a261b0608",
+    "semantic_hash": ""
+  },
+  "07-Periodos/2024-09.md": {
+    "mtime": 1784310355.0087023,
+    "ast_hash": "ff351e685df292eee4beff573cca0e33",
+    "semantic_hash": ""
+  },
+  "12-Productos/Beneficios.md": {
+    "mtime": 1784310711.824376,
+    "ast_hash": "9879a56121c634aceab6f9dadabd91b3",
+    "semantic_hash": ""
+  },
+  "12-Productos/Cajas de Ahorro.md": {
+    "mtime": 1784310711.822548,
+    "ast_hash": "a8f2fb4ccf8717cc88133b5f69c790f4",
+    "semantic_hash": ""
+  },
+  "12-Productos/Fondos.md": {
+    "mtime": 1784310711.823691,
+    "ast_hash": "5b0cf4b6ef1362495481b9f3606bde8a",
+    "semantic_hash": ""
+  },
+  "12-Productos/Hipotecarios.md": {
+    "mtime": 1784310711.8252208,
+    "ast_hash": "ac26bbf9493592e2a6606f03c04319c9",
+    "semantic_hash": ""
+  },
+  "12-Productos/Mall.md": {
+    "mtime": 1784310711.823126,
+    "ast_hash": "ae1dc71b343188ee95df0d9c7529a04f",
+    "semantic_hash": ""
+  },
+  "12-Productos/Pymes.md": {
+    "mtime": 1784310711.8257635,
+    "ast_hash": "85928bc533dc15d1e6558346d05364d9",
+    "semantic_hash": ""
+  },
+  "12-Productos/Sueldos.md": {
+    "mtime": 1784310711.821951,
+    "ast_hash": "aafd7c00753f055faa2aca07a2979e41",
+    "semantic_hash": ""
+  },
+  "12-Productos/Tarjetas.md": {
+    "mtime": 1784310711.821285,
+    "ast_hash": "706b1be484970c18dc82a5d374072f1d",
+    "semantic_hash": ""
+  },
+  "13-Competencia/BBVA.md": {
+    "mtime": 1784310711.8287842,
+    "ast_hash": "4463a4f3b2b6aa67821e02226a16474e",
+    "semantic_hash": ""
+  },
+  "13-Competencia/Banco Hipotecario.md": {
+    "mtime": 1784310711.8293555,
+    "ast_hash": "a709fc4c95058c4fe439033ad205939c",
+    "semantic_hash": ""
+  },
+  "13-Competencia/Banco Macro.md": {
+    "mtime": 1784310711.8282154,
+    "ast_hash": "4284fe33f8fcec9db4e8229a98ba0718",
+    "semantic_hash": ""
+  },
+  "13-Competencia/Banco Supervielle.md": {
+    "mtime": 1784310711.827645,
+    "ast_hash": "d2be3823acf19ab9863813dea0c75a1d",
+    "semantic_hash": ""
+  },
+  "13-Competencia/Competencia - \u00cdndice.md": {
+    "mtime": 1784310711.8320138,
+    "ast_hash": "08d65f454a2968cd75aba10d69787326",
+    "semantic_hash": ""
+  },
+  "13-Competencia/Mercado Pago.md": {
+    "mtime": 1784310711.8313346,
+    "ast_hash": "435a0d7f46b7ba8b8a5277ba485402d9",
+    "semantic_hash": ""
+  },
+  "13-Competencia/Naranja X.md": {
+    "mtime": 1784310711.8300319,
+    "ast_hash": "9283458eb6c5ac350ad7cdc54accabca",
+    "semantic_hash": ""
+  },
+  "13-Competencia/Ual\u00e1.md": {
+    "mtime": 1784310711.8305972,
+    "ast_hash": "efb88bd3bb263364270a7d5defec7fc8",
+    "semantic_hash": ""
+  },
+  "14-Pilares/Pilar - Beneficios.md": {
+    "mtime": 1784310711.8352406,
+    "ast_hash": "6983c67ec9a2765062cf608cd0ffea6e",
+    "semantic_hash": ""
+  },
+  "14-Pilares/Pilar - Educaci\u00f3n.md": {
+    "mtime": 1784310711.833415,
+    "ast_hash": "3870136efb1210b828292a2e15a3602d",
+    "semantic_hash": ""
+  },
+  "14-Pilares/Pilar - Lifestyle.md": {
+    "mtime": 1784310711.8328717,
+    "ast_hash": "82523d11b7b03476c848b9931afa55a9",
+    "semantic_hash": ""
+  },
+  "14-Pilares/Pilar - Productos.md": {
+    "mtime": 1784310711.8342705,
+    "ast_hash": "9c6de364c0f6a4622d2f97c6d7be0b20",
+    "semantic_hash": ""
+  },
+  "15-Adhoc/Ad-hoc - \u00cdndice.md": {
+    "mtime": 1784310711.8363442,
+    "ast_hash": "c2c6fd30a4a4e2807b046354e658cd46",
+    "semantic_hash": ""
+  },
+  "16-Extraccion/Inventario de Reportes Drive.md": {
+    "mtime": 1784312243.8458405,
+    "ast_hash": "0a6ada5dbe525179acf6cc7ae9c70503",
+    "semantic_hash": ""
+  },
+  "16-Extraccion/Receta - Extracci\u00f3n de reportes.md": {
+    "mtime": 1784312289.5853412,
+    "ast_hash": "b550fb002dd26e4ef887c7d10e822583",
+    "semantic_hash": ""
+  }
+}

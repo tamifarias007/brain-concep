@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Obsidian workspace/cache (config local, no versionar)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/.DS_Store
+
+# Temp
+*.tmp
+*~
