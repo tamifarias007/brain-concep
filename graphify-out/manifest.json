@@ -14,7 +14,7 @@
     "ast_hash": "be7621bb4dd0df9f1353fec531183f07",
     "semantic_hash": ""
   },
-  "00-Indice/\u00cdndice del Vault (MOC).md": {
+  "00-Indice/Índice del Vault (MOC).md": {
     "mtime": 1784301954.786677,
     "ast_hash": "6f73e27d7e3fb67446684c9292467cc1",
     "semantic_hash": ""
@@ -79,17 +79,17 @@
     "ast_hash": "604126b6c5db0ce7e8544764567aed31",
     "semantic_hash": ""
   },
-  "04-Metricas/M\u00e9tricas - \u00cdndice.md": {
+  "04-Metricas/Métricas - Índice.md": {
     "mtime": 1784556823.4176624,
     "ast_hash": "4473ef43af073a05735bfa272bd7ddf6",
     "semantic_hash": ""
   },
-  "05-Campanas/Campa\u00f1a Verano 2026.md": {
+  "05-Campanas/Campaña Verano 2026.md": {
     "mtime": 1784301954.7989507,
     "ast_hash": "786f0bab4411cdac3ed41a25e4a61d8f",
     "semantic_hash": ""
   },
-  "05-Campanas/Campa\u00f1as - \u00cdndice.md": {
+  "05-Campanas/Campañas - Índice.md": {
     "mtime": 1784301954.79751,
     "ast_hash": "e3a8b34e6ce9bdb47032fb2b7d5ae5d3",
     "semantic_hash": ""
@@ -99,22 +99,22 @@
     "ast_hash": "4a9818a4d1caf5b574b5c3ee484b92a7",
     "semantic_hash": ""
   },
-  "07-Periodos/Periodos - \u00cdndice.md": {
+  "07-Periodos/Periodos - Índice.md": {
     "mtime": 1784418084.0279188,
     "ast_hash": "0df16a4257992b3af38d7dbe3eba92c5",
     "semantic_hash": ""
   },
-  "08-Insights/Insight - Ca\u00edda de CTR 2da quincena julio 2026.md": {
+  "08-Insights/Insight - Caída de CTR 2da quincena julio 2026.md": {
     "mtime": 1784301954.8039649,
     "ast_hash": "313de695457123e0f224a4d368d1f977",
     "semantic_hash": ""
   },
-  "08-Insights/Insights - \u00cdndice.md": {
+  "08-Insights/Insights - Índice.md": {
     "mtime": 1784301954.803361,
     "ast_hash": "9b96be34b0cc3e5926e5a8da337fa7bf",
     "semantic_hash": ""
   },
-  "09-Aprendizajes/Aprendizajes e Hip\u00f3tesis.md": {
+  "09-Aprendizajes/Aprendizajes e Hipótesis.md": {
     "mtime": 1784301954.8048182,
     "ast_hash": "2be04a27de2b58908702a814e6e85ebe",
     "semantic_hash": ""
@@ -174,7 +174,7 @@
     "ast_hash": "657f257474607626425ff9e3e2d5d2e7",
     "semantic_hash": ""
   },
-  "14-Pilares/Pilar - Educaci\u00f3n.md": {
+  "14-Pilares/Pilar - Educación.md": {
     "mtime": 1784418084.012514,
     "ast_hash": "6fc7799ae7b04202506fdcccc9885770",
     "semantic_hash": ""
@@ -189,7 +189,7 @@
     "ast_hash": "28adea23d7bc42514c42dcc647aeef82",
     "semantic_hash": ""
   },
-  "15-Adhoc/Ad-hoc - \u00cdndice.md": {
+  "15-Adhoc/Ad-hoc - Índice.md": {
     "mtime": 1784418084.0338056,
     "ast_hash": "294ab06d453e430f8eb7924c6ba6e479",
     "semantic_hash": ""
@@ -199,29 +199,9 @@
     "ast_hash": "e23575ba5596b5a0bd3b80966461e32b",
     "semantic_hash": ""
   },
-  "16-Extraccion/Receta - Extracci\u00f3n de reportes.md": {
+  "16-Extraccion/Receta - Extracción de reportes.md": {
     "mtime": 1784314214.696829,
     "ast_hash": "2f0bcb0c46883e74d152ef957f9a182c",
-    "semantic_hash": ""
-  },
-  ".obsidian/app.json": {
-    "mtime": 1784319532.6204298,
-    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
-    "semantic_hash": ""
-  },
-  ".obsidian/appearance.json": {
-    "mtime": 1784319532.6219192,
-    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
-    "semantic_hash": ""
-  },
-  ".obsidian/core-plugins.json": {
-    "mtime": 1784319532.1344643,
-    "ast_hash": "7c877bea49eaeabb100563bd157b9051",
-    "semantic_hash": ""
-  },
-  ".obsidian/workspace.json": {
-    "mtime": 1784558864.2100785,
-    "ast_hash": "600415bd8b634a2db6758753a44e587c",
     "semantic_hash": ""
   },
   "07-Periodos/year-2024/2024-03.md": {
@@ -269,7 +249,7 @@
     "ast_hash": "bb3a1a67750422f3a7f3cda4ac63c992",
     "semantic_hash": ""
   },
-  "07-Periodos/year-2024/\u00cdndice 2024.md": {
+  "07-Periodos/year-2024/Índice 2024.md": {
     "mtime": 1784418084.0239427,
     "ast_hash": "b18a82a0aa557a7a2d771e2e1f428b1e",
     "semantic_hash": ""
@@ -334,7 +314,7 @@
     "ast_hash": "8a9de64a958fe002da255bbe61dbced3",
     "semantic_hash": ""
   },
-  "07-Periodos/year-2025/\u00cdndice 2025.md": {
+  "07-Periodos/year-2025/Índice 2025.md": {
     "mtime": 1784418084.0257027,
     "ast_hash": "626c2cc9fe7adfc0ebcedb34829d97c7",
     "semantic_hash": ""
@@ -369,17 +349,17 @@
     "ast_hash": "cd229159e87ce30981256e9c650bae58",
     "semantic_hash": ""
   },
-  "07-Periodos/year-2026/\u00cdndice 2026.md": {
+  "07-Periodos/year-2026/Índice 2026.md": {
     "mtime": 1784418084.0271451,
     "ast_hash": "03dabe78fbf3ecba48f717162ae8127f",
     "semantic_hash": ""
   },
-  "10-Contexto/Atenci\u00f3n al cliente.md": {
+  "10-Contexto/Atención al cliente.md": {
     "mtime": 1784418084.0226488,
     "ast_hash": "246039340bfcd18a600b57d1a0388a84",
     "semantic_hash": ""
   },
-  "13-Competencia/Categorizaci\u00f3n de Competencia (Productos).md": {
+  "13-Competencia/Categorización de Competencia (Productos).md": {
     "mtime": 1784418084.021803,
     "ast_hash": "936a4b56a3d3f260d90ae3fb85dac21e",
     "semantic_hash": ""
@@ -404,7 +384,7 @@
     "ast_hash": "d2be3823acf19ab9863813dea0c75a1d",
     "semantic_hash": ""
   },
-  "13-Competencia/Marcas/Marcas - \u00cdndice.md": {
+  "13-Competencia/Marcas/Marcas - Índice.md": {
     "mtime": 1784418084.0368533,
     "ast_hash": "2a125881dc2f0d33aaaddffa39e1c19e",
     "semantic_hash": ""
@@ -419,12 +399,12 @@
     "ast_hash": "9283458eb6c5ac350ad7cdc54accabca",
     "semantic_hash": ""
   },
-  "13-Competencia/Marcas/Ual\u00e1.md": {
+  "13-Competencia/Marcas/Ualá.md": {
     "mtime": 1784310711.8305972,
     "ast_hash": "efb88bd3bb263364270a7d5defec7fc8",
     "semantic_hash": ""
   },
-  "13-Competencia/Reportes/Competencia - \u00cdndice.md": {
+  "13-Competencia/Reportes/Competencia - Índice.md": {
     "mtime": 1784418084.0361624,
     "ast_hash": "ba066383952e53e76fbffdcbeae339de",
     "semantic_hash": ""
@@ -484,7 +464,7 @@
     "ast_hash": "85a4048c7227672eb2dcbc31f3857a07",
     "semantic_hash": ""
   },
-  "14-Pilares/Categorizaci\u00f3n Org\u00e1nica (Pilares y Tem\u00e1ticas).md": {
+  "14-Pilares/Categorización Orgánica (Pilares y Temáticas).md": {
     "mtime": 1784418084.0161347,
     "ast_hash": "929e9fad95100cc33b639d120c4d5c42",
     "semantic_hash": ""
@@ -504,22 +484,22 @@
     "ast_hash": "6d011af90903cb154623d95e8a793997",
     "semantic_hash": ""
   },
-  "14-Pilares/Pilares - \u00cdndice.md": {
+  "14-Pilares/Pilares - Índice.md": {
     "mtime": 1784418084.0155225,
     "ast_hash": "bf769d45437ca368102bafa4f22dbbfb",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2024/Ad-hoc - Cr\u00e9ditos Hipotecarios 05-2024.md": {
+  "15-Adhoc/adhoc-year-2024/Ad-hoc - Créditos Hipotecarios 05-2024.md": {
     "mtime": 1784410991.0436285,
     "ast_hash": "a5e29891043e6a3378eafbcc0e8ca699",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2024/Ad-hoc - Iv\u00e1n de Pineda 12-2024.md": {
+  "15-Adhoc/adhoc-year-2024/Ad-hoc - Iván de Pineda 12-2024.md": {
     "mtime": 1784411001.1389909,
     "ast_hash": "dc65ef5f3a60ff1ba3bceba078a9b9e3",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2024/Ad-hoc - Moderaci\u00f3n Fraudes 2024.md": {
+  "15-Adhoc/adhoc-year-2024/Ad-hoc - Moderación Fraudes 2024.md": {
     "mtime": 1784411426.825767,
     "ast_hash": "ef2219d2dba5238f717a483dbb67e0ea",
     "semantic_hash": ""
@@ -554,12 +534,12 @@
     "ast_hash": "33c633166b3646e13985d1f4490d47a6",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2024/\u00cdndice Ad-hoc 2024.md": {
+  "15-Adhoc/adhoc-year-2024/Índice Ad-hoc 2024.md": {
     "mtime": 1784418084.029733,
     "ast_hash": "9ebcc2fe772d08224f02658cde133bea",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2025/Ad-hoc - Aumento del d\u00f3lar Sep 2025.md": {
+  "15-Adhoc/adhoc-year-2025/Ad-hoc - Aumento del dólar Sep 2025.md": {
     "mtime": 1784411909.2286837,
     "ast_hash": "8a8c26009e6cf2494d71f718f881cdf3",
     "semantic_hash": ""
@@ -589,7 +569,7 @@
     "ast_hash": "d288356a8f4cc9ea2f9714561b2f9633",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2025/Ad-hoc - Campa\u00f1a Fondos 2025.md": {
+  "15-Adhoc/adhoc-year-2025/Ad-hoc - Campaña Fondos 2025.md": {
     "mtime": 1784411662.2729094,
     "ast_hash": "246fb20a949ad1c3a79a3ccf3c4708e9",
     "semantic_hash": ""
@@ -599,7 +579,7 @@
     "ast_hash": "034b22b1ac94d936adc3f0565b7d7ffa",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2025/Ad-hoc - Ca\u00edda Mobile Banking Oct 2025.md": {
+  "15-Adhoc/adhoc-year-2025/Ad-hoc - Caída Mobile Banking Oct 2025.md": {
     "mtime": 1784411915.3609016,
     "ast_hash": "13559b9e69d2b27256482fb53a8aab24",
     "semantic_hash": ""
@@ -614,7 +594,7 @@
     "ast_hash": "3b3ecb923e4d817ad29edd0f9c315b63",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2025/Ad-hoc - Gonz\u00e1lez Prieto Sep 2025.md": {
+  "15-Adhoc/adhoc-year-2025/Ad-hoc - González Prieto Sep 2025.md": {
     "mtime": 1784411899.6046839,
     "ast_hash": "493007f440b325aa10d45af94db34488",
     "semantic_hash": ""
@@ -639,7 +619,7 @@
     "ast_hash": "9723f54145341bf2ce4e8615e582cace",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2025/Ad-hoc - Reporte Anual Org\u00e1nico 2025.md": {
+  "15-Adhoc/adhoc-year-2025/Ad-hoc - Reporte Anual Orgánico 2025.md": {
     "mtime": 1784411685.1947577,
     "ast_hash": "8b17319992323b278bf4f9c29c31ac21",
     "semantic_hash": ""
@@ -649,7 +629,7 @@
     "ast_hash": "3474f14a6684e6f7637056b24f0f9c90",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2025/Ad-hoc - Robo Sucursal Tucum\u00e1n Jun 2025.md": {
+  "15-Adhoc/adhoc-year-2025/Ad-hoc - Robo Sucursal Tucumán Jun 2025.md": {
     "mtime": 1784411489.0120764,
     "ast_hash": "d7c5c86d904f217c2a5b0b8af13b87e3",
     "semantic_hash": ""
@@ -659,7 +639,7 @@
     "ast_hash": "ac5ca690815688f9b79f87213c6990a1",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2025/\u00cdndice Ad-hoc 2025.md": {
+  "15-Adhoc/adhoc-year-2025/Índice Ad-hoc 2025.md": {
     "mtime": 1784418084.0320463,
     "ast_hash": "5a914f9fad9d646a7ee6791c38105ef7",
     "semantic_hash": ""
@@ -674,7 +654,7 @@
     "ast_hash": "ceaec48a2808842d404dba66173d1049",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2026/Ad-hoc - KPIs org\u00e1nico 04-2026.md": {
+  "15-Adhoc/adhoc-year-2026/Ad-hoc - KPIs orgánico 04-2026.md": {
     "mtime": 1784556825.4131815,
     "ast_hash": "eafd83639879e0a5f9580a17b3505477",
     "semantic_hash": ""
@@ -684,17 +664,12 @@
     "ast_hash": "c339f9df1bd0a97cb449c5b07c4196fd",
     "semantic_hash": ""
   },
-  "15-Adhoc/adhoc-year-2026/\u00cdndice Ad-hoc 2026.md": {
+  "15-Adhoc/adhoc-year-2026/Índice Ad-hoc 2026.md": {
     "mtime": 1784418084.033225,
     "ast_hash": "59f12efdb7b162cdfbb33c741e047051",
     "semantic_hash": ""
   },
-  ".obsidian/graph.json": {
-    "mtime": 1784555628.421999,
-    "ast_hash": "fddac1efbd22f8566a4091cf895961af",
-    "semantic_hash": ""
-  },
-  "12-Productos/Productos - \u00cdndice.md": {
+  "12-Productos/Productos - Índice.md": {
     "mtime": 1784552760.101092,
     "ast_hash": "8cde646d9f45928446fccfd813f1a9c6",
     "semantic_hash": ""
@@ -704,7 +679,7 @@
     "ast_hash": "f4bd957e6a31669831c6da34a3399523",
     "semantic_hash": ""
   },
-  "00-Indice/Tareas - Orquestaci\u00f3n.md": {
+  "00-Indice/Tareas - Orquestación.md": {
     "mtime": 1784554816.2686894,
     "ast_hash": "6569a9791da67ce254b34f9420857ec8",
     "semantic_hash": ""
@@ -714,7 +689,7 @@
     "ast_hash": "90998c06ecdc03dde4ca5c9a303bd45d",
     "semantic_hash": ""
   },
-  "08-Insights/Metodolog\u00eda de Insights.md": {
+  "08-Insights/Metodología de Insights.md": {
     "mtime": 1784555557.989978,
     "ast_hash": "2cb13539b132b704724ebe578f6dc411",
     "semantic_hash": ""
@@ -729,32 +704,7 @@
     "ast_hash": "3c31d2177b08b1ca7c4863c94758e922",
     "semantic_hash": ""
   },
-  ".obsidian/community-plugins.json": {
-    "mtime": 1784557321.555829,
-    "ast_hash": "996c9e14aaf3ecc4e353918364108437",
-    "semantic_hash": ""
-  },
-  ".obsidian/plugins/obsidian-git/data.json": {
-    "mtime": 1784557716.950999,
-    "ast_hash": "79d2e93aa96b54f7e97c49cee2347018",
-    "semantic_hash": ""
-  },
-  ".obsidian/plugins/obsidian-git/main.js": {
-    "mtime": 1784557217.5703108,
-    "ast_hash": "402bbc3dc70f72d79a887c55ac33546a",
-    "semantic_hash": ""
-  },
-  ".obsidian/plugins/obsidian-git/manifest.json": {
-    "mtime": 1784557217.2385442,
-    "ast_hash": "39355b86b9df909f1fac90c94d03a737",
-    "semantic_hash": ""
-  },
-  ".obsidian/plugins/obsidian-git/obsidian_askpass.sh": {
-    "mtime": 1784557662.3309174,
-    "ast_hash": "f662d5f216d371e86d1b108ba5d22a5f",
-    "semantic_hash": ""
-  },
-  "00-Indice/Gu\u00eda del Sistema (para el equipo).md": {
+  "00-Indice/Guía del Sistema (para el equipo).md": {
     "mtime": 1784558854.399732,
     "ast_hash": "7fad99c3b85a74d61342c46c00912dc0",
     "semantic_hash": ""

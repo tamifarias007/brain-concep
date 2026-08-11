@@ -1,0 +1,9 @@
+# Config y plugins de Obsidian (main.js de plugins hincha el grafo)
+.obsidian/
+
+# Salida del propio graphify (evitar auto-indexar)
+graphify-out/
+
+# macOS
+.DS_Store
+**/.DS_Store
